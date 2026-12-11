@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-nbrb-by",
+  "version": "0.1.0",
+  "description": "National Bank of the Republic of Belarus pack. Official Belarusian ruble exchange rates and rate history from the National Bank of the Republic of Belarus.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-nbrb-by": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "nbrb-by"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-nbrb-by.git"
+  },
+  "mcpName": "io.github.pipeworx-io/nbrb-by",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "nbrb-by",
+    "gatewaySlug": "nbrb-by",
+    "sourceHash": "v1-ae07213a3bf23e583aea187049d08f439718492ace26e8844663d5f9ff32e621",
+    "sourceCommit": "bad02c1810edb3da013c27be6f270316af92c71e"
+  }
+}
